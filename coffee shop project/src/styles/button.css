@@ -1,0 +1,18 @@
+.btns{
+    color: rgb(174, 121, 15);
+    background-color: rgb(253, 253, 253);
+    border: 0cap;
+
+    height: 20px;
+    width: 100px;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+}
+.btns:hover{
+
+text-shadow: 10cap;
+color: black;
+}

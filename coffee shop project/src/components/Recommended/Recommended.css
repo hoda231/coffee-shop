@@ -1,0 +1,23 @@
+.recommended-flex {
+    display: flex;
+    margin-left: 0rem;
+   gap: 4rem;
+  }
+  
+  .recommended-title {
+
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-size: 20px;
+    color: rgb(168, 125, 37);
+  }
+  .recommended-flex.all
+ {
+  color: rgb(98, 95, 100);
+  background-image: url('../data/assets/expensive.jpg');
+ }
+ @media only screen and (max-width: 900px) {
+  .recommended-flex {
+   margin-left: 0px;
+   gap: 2rem;
+  }}

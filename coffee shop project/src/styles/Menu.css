@@ -1,0 +1,74 @@
+.menu {
+  width: 100%;
+  display: grid;
+  justify-content: center;
+  flex-direction: column;
+ 
+ 
+}
+
+.menu .menuTitle {
+  font-family: cursive;
+  font-size: 50px;
+
+}
+
+
+
+/* MENU ITEM STYLING */
+
+.detail{
+ 
+  color: rgb(255, 255, 255);
+   background-color: rgb(118, 59, 13);
+    border: 1.5px solid #643808;
+    border-radius: 2em;
+    padding: 0.6rem 0.8rem;
+    margin-left: 10vw;
+    margin-top:-6vw; 
+    font-size: 1rem;
+    cursor: pointer;
+
+}
+.menuItem {
+  border-radius: 15px;
+  grid-template-columns: 1fr 1fr  1fr 1fr;
+  width: 18%;
+  height: 340px;
+  margin: 20px;
+  box-shadow: 0px 3px 15px rgba(115, 53, 53, 0.2);
+}
+.menuItem:hover {
+  box-shadow: 0px 3px 15px rgba(0, 0, 0, 0.5);
+  transition: 0.3s ease-in;
+  cursor: pointer;
+}
+
+.menuItem div {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  width: 100%;
+  height: 200px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.menuItem h1 {
+  margin-left: 20px;
+  color: rgb(79, 39, 19);
+}
+.menuItem p {
+  margin-right: 200px;
+  margin-top: 10%;
+  color: rgb(79, 39, 19);
+}
+
+@media only screen and (max-width: 700px) {
+  .menuItem {
+    grid-template-columns: 1fr ;
+    width: 55%;
+    height: 350px;
+   
+  }
+}
